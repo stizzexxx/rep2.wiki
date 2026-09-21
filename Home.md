@@ -344,3 +344,5 @@ Hello, World!
  
 > Данный репозиторий создан в образовательных целях.
 
+<img width="1106" height="1106" alt="images" src="https://github.com/user-attachments/assets/d9145407-492c-4129-8bc0-e736705361cd" />
+<img width="553" height="553" alt="images" src="https://github.com/user-attachments/assets/cb66c3d1-63f6-42c7-a549-1aabbba637f5" />
