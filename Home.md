@@ -344,4 +344,4 @@ Hello, World!
  
 > Данный репозиторий создан в образовательных целях.
 
-[кот толстый] (https://s.fotora.ru/bf2b8dea08fa07f1.jpeg)
+![кот] (https://s.fotora.ru/bf2b8dea08fa07f1.jpeg)
